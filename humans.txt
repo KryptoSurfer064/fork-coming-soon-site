@@ -1,0 +1,21 @@
+/* TEAM */
+Company: Fork Radio LTD
+Built by: streamers, for streamers
+Location: United Kingdom
+Instagram: @forkradio
+TikTok: @forkradio
+
+/* JOIN US */
+We're looking for a technical co-founder.
+Say hi: https://www.instagram.com/forkradio
+
+/* THANKS */
+Every voice streamer who kept the mic warm.
+
+/* SITE */
+Last update: 2026/12/07
+Standards: HTML5, CSS3
+Hosting: DigitalOcean App Platform
+DNS and analytics: Cloudflare
+Waitlist: Jotform
+Psst: try the Konami code on the homepage.
