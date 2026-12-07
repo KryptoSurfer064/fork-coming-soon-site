@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://forkradio.org/sitemap.xml
+Sitemap: https://www.forkradio.org/sitemap.xml
